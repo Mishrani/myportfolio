@@ -1,0 +1,82 @@
+.filterGroup {
+  display: flex;
+  flex: 1 0 100%;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-2);
+}
+
+.filterBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.45rem;
+  min-height: 2.35rem;
+  padding: 0.375rem 0.85rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: 1.2;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-outer);
+  border-radius: 2px;
+  background-color: var(--bg-page);
+  transition:
+    color 140ms ease,
+    background-color 140ms ease,
+    border-color 140ms ease;
+}
+
+.filterBtn:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-card);
+  border-color: var(--border-strong);
+}
+
+.filterBtnActive {
+  color: var(--bg-page);
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.filterBtnActive:hover {
+  color: var(--bg-page);
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.count {
+  opacity: 0.88;
+}
+
+.list {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.liveStatus {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.emptyState {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  padding: var(--space-4) 0;
+}
+
+@media (max-width: 640px) {
+  .filterGroup {
+    width: 100%;
+  }
+
+  .filterBtn {
+    min-height: 2.75rem;
+    padding: 0.45rem 0.85rem;
+  }
+}

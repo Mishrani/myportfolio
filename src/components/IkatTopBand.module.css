@@ -1,0 +1,11 @@
+.band {
+  width: 100%;
+  height: 5px;
+  line-height: 0;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-outer);
+}
+
+.svg {
+  display: block;
+}
